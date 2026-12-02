@@ -13,7 +13,7 @@
 
 # Reference for enumeration and exfil in a stealthy way
 
-A short description of what these notes cover, who they are for and what you will have at the end.
+Windows system enumeration using VBScript reference
 
 ## Overview
 
