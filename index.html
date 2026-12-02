@@ -1,7 +1,44 @@
-<html>
-        <head>
-        </head>
-        <body>
-                <h1>Hello</h1>
-        </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project Name</title>
+  <meta name="description" content="Notes, instructions and copy-ready code snippets.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📝</text></svg>">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/vendor/marked.umd.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <button class="nav-toggle" type="button" aria-controls="toc" aria-expanded="false" aria-label="Toggle table of contents">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <a class="site-title" href="#top">Project Name</a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="toc" id="toc" aria-label="Table of contents">
+      <p class="toc__title">On this page</p>
+      <ul class="toc__list"><!-- Generated from the h2/h3 headings by assets/js/main.js --></ul>
+    </nav>
+
+    <!-- The notes live in content.md; this page loads and displays them. -->
+    <main class="content" id="content" data-src="content.md">
+      <p class="page-message">Loading…</p>
+      <noscript>
+        <p>This page needs JavaScript to display the notes. You can read them in <a href="content.md">content.md</a>.</p>
+      </noscript>
+    </main>
+  </div>
+
+  <footer class="site-footer" hidden>
+    <p>Last updated: <time></time></p>
+  </footer>
+</body>
 </html>
